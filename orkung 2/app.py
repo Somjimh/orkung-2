@@ -108,6 +108,9 @@ def create_app(config_object=Config):
     app.register_blueprint(milestones_bp)
     app.register_blueprint(today_bp)
     app.register_blueprint(farmapp_bp)
+    if not app.config.get("TESTING") and not os.environ.get("ORKUNG_SKIP_ONE_TIME_IMPORTS"):
+        import one_time_imports
+        one_time_imports.run(app)
 
     return app
 

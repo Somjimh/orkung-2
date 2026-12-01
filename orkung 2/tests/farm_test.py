@@ -13,6 +13,7 @@ import re
 import shutil
 import sqlite3
 import sys
+os.environ["ORKUNG_SKIP_ONE_TIME_IMPORTS"] = "1"
 import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))

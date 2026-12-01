@@ -12,6 +12,7 @@ import os
 import shutil
 import sqlite3
 import sys
+os.environ["ORKUNG_SKIP_ONE_TIME_IMPORTS"] = "1"
 import tempfile
 from datetime import date, timedelta
 
